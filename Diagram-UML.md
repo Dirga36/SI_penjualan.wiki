@@ -5,3 +5,5 @@
 
 
 ## 2. Class Diagram
+
+<img width="1920" height="1080" alt="Class Diagram SI_penjualan (1)" src="https://github.com/user-attachments/assets/b3ad92f9-be38-4f3f-8f04-7108497b34e4" />
