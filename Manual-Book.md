@@ -32,7 +32,7 @@
 
 SI Penjualan (Sistem Informasi Penjualan) adalah aplikasi e-commerce berbasis web yang dirancang untuk mengelola penjualan produk secara online. Sistem ini menyediakan panel administrasi yang lengkap dan mudah digunakan untuk mengelola semua aspek bisnis e-commerce Anda.
 
-**[GAMBAR SLOT 1: Screenshot Dashboard Utama]**
+<img width="1366" height="768" alt="Screenshot (303)" src="https://github.com/user-attachments/assets/8d55e536-1f6b-4d0a-907e-5a4cd93b988f" />
 
 ### 1.2 Fitur Utama
 
@@ -47,7 +47,7 @@ Aplikasi ini dilengkapi dengan fitur-fitur berikut:
 - ✅ **Auto Slug Generation** - URL otomatis dihasilkan dari nama produk
 - ✅ **Dashboard Admin Modern** - Antarmuka yang intuitif dengan Filament
 
-**[GAMBAR SLOT 2: Diagram Alur Fitur Sistem]**
+<img width="741" height="922" alt="539749533-1c59262a-75a5-48f8-a6b8-4bba8dff4c33" src="https://github.com/user-attachments/assets/24ba314b-c461-43f0-aceb-9ef85b6d053d" />
 
 ### 1.3 Keuntungan Menggunakan SI Penjualan
 
@@ -91,7 +91,7 @@ Pastikan ekstensi PHP berikut terinstall:
 - XML
 - GD atau Imagick (untuk image processing)
 
-**[GAMBAR SLOT 3: Checklist Persyaratan Sistem]**
+<img width="1366" height="768" alt="Screenshot (304)" src="https://github.com/user-attachments/assets/b7933866-36b8-440e-ab72-ec699778948b" />
 
 ### 2.3 Browser Compatibility
 
@@ -114,7 +114,7 @@ git clone <repository-url> SI_penjualan
 cd SI_penjualan
 ```
 
-**[GAMBAR SLOT 4: Screenshot Terminal Clone Repository]**
+<img width="1366" height="768" alt="Screenshot (307)" src="https://github.com/user-attachments/assets/8ab96bfd-c5b1-4455-984a-6958d9bee318" />
 
 #### Langkah 2: Instalasi Dependencies
 
@@ -131,7 +131,7 @@ Perintah ini akan otomatis:
 - Generate application key
 - Menjalankan migrasi database
 
-**[GAMBAR SLOT 5: Screenshot Proses Instalasi]**
+<img width="1366" height="768" alt="Screenshot (308)" src="https://github.com/user-attachments/assets/05083315-07d6-4b99-8a1e-6a8fe0c4e100" />
 
 #### Langkah 3: Konfigurasi Database
 
@@ -159,24 +159,20 @@ DB_DATABASE=/absolute/path/to/database.sqlite
 php artisan migrate
 ```
 
-**[GAMBAR SLOT 6: Screenshot Hasil Migrasi Database]**
+<img width="1366" height="768" alt="Screenshot (309)" src="https://github.com/user-attachments/assets/c9d213ce-ea50-42a3-ba8b-d4a2362b0617" />
 
 #### Langkah 5: Buat Admin User
 
-Buat user admin pertama melalui tinker:
+Buat user admin pertama melalui filament:
 
 ```bash
-php artisan tinker
+php artisan make:filament-user
+
+contoh
 ```
-
-Kemudian jalankan:
-
-```php
-\App\Models\User::create([
-    'name' => 'Admin',
-    'email' => 'admin@example.com',
-    'password' => bcrypt('password')
-]);
+    'name' => 'Admin'
+    'email' => 'admin@example.com'
+    'password' => 'password'
 ```
 
 ### 3.2 Konfigurasi File Storage
@@ -187,7 +183,7 @@ Buat symlink untuk storage publik:
 php artisan storage:link
 ```
 
-**[GAMBAR SLOT 7: Screenshot Struktur Folder Storage]**
+<img width="1366" height="768" alt="Screenshot (312)" src="https://github.com/user-attachments/assets/6403c1ce-c9c4-4f4b-81a5-29f9d7245ab5" />
 
 ### 3.3 Konfigurasi Tambahan (Opsional)
 
@@ -230,7 +226,7 @@ Perintah ini akan menjalankan:
 - Log viewer (Laravel Pail)
 - Vite development server (untuk assets)
 
-**[GAMBAR SLOT 8: Screenshot Terminal Running Dev Server]**
+<img width="1366" height="768" alt="Screenshot (315)" src="https://github.com/user-attachments/assets/57b6f32b-aadb-4713-bcea-6ba930b6aa37" />
 
 #### Opsi 2: Menjalankan Manual
 
@@ -251,7 +247,7 @@ Buka browser dan akses:
 http://localhost:8000/admin
 ```
 
-**[GAMBAR SLOT 9: Screenshot Halaman Login Admin]**
+<img width="1366" height="768" alt="Screenshot (316)" src="https://github.com/user-attachments/assets/0c97c50a-b4ea-4413-ae5b-58c7b3fa62b1" />
 
 Login menggunakan kredensial admin yang telah dibuat:
 - Email: `admin@example.com`
@@ -261,7 +257,7 @@ Login menggunakan kredensial admin yang telah dibuat:
 
 Setelah login, Anda akan melihat dashboard admin dengan menu navigasi di sidebar:
 
-**[GAMBAR SLOT 10: Screenshot Dashboard Lengkap dengan Navigasi]**
+<img width="1366" height="768" alt="Screenshot (317)" src="https://github.com/user-attachments/assets/ba58e26a-a0ac-46a6-b52d-2670a8f13d31" />
 
 Menu utama yang tersedia:
 - **Dashboard** - Ringkasan data dan statistik
@@ -277,23 +273,11 @@ Menu utama yang tersedia:
 
 ### 5.1 Layout Dashboard
 
-Dashboard menggunakan Filament Admin Panel dengan komponen:
+Dashboard menggunakan Filament Admin Panel dengan komponen Sidebar Navigation
 
-1. **Top Navigation Bar**
-   - User profile dropdown
-   - Notifications
-   - Search global
+Navigasi sidebar di sebelah kiri dashboard menampilkan menu-menu utama untuk mengakses berbagai fitur sistem.
 
-2. **Sidebar Navigation**
-   - Menu navigasi utama
-   - Dapat collapse/expand
-
-3. **Content Area**
-   - Area kerja utama
-   - Breadcrumb navigation
-   - Action buttons
-
-**[GAMBAR SLOT 11: Annotated Screenshot Layout Dashboard]**
+<img width="1366" height="768" alt="Screenshot (317)anno" src="https://github.com/user-attachments/assets/eb6d5da4-bc67-4aad-95c7-3a9132e6f0c3" />
 
 ### 5.2 Tabel Data (Data Tables)
 
@@ -305,15 +289,13 @@ Semua halaman list menggunakan tabel interaktif dengan fitur:
 - **Bulk Actions** - Aksi untuk multiple record sekaligus
 - **Inline Actions** - Edit, View, Delete per row
 
-**[GAMBAR SLOT 12: Screenshot Contoh Tabel Data]**
+<img width="1366" height="768" alt="Screenshot (320)" src="https://github.com/user-attachments/assets/8408eb4a-4355-45e5-859d-a7326be6abf5" />
 
 ### 5.3 Form Input
 
 Form input dilengkapi dengan:
 - Validasi real-time
-- Helper text dan tooltips
 - Auto-save draft (pada beberapa form)
-- Responsive design
 
 **[GAMBAR SLOT 13: Screenshot Contoh Form Input]**
 
@@ -331,25 +313,23 @@ Kategori digunakan untuk mengorganisir produk berdasarkan jenisnya. Setiap produ
 2. Tabel akan menampilkan semua kategori yang tersedia
 3. Gunakan search box untuk mencari kategori tertentu
 
-**[GAMBAR SLOT 14: Screenshot List Categories]**
 
 ### 6.3 Menambah Kategori Baru
 
 **Langkah-langkah:**
 
+<img width="1366" height="768" alt="Screenshot (327)" src="https://github.com/user-attachments/assets/a2019279-4c7c-47e5-b3ed-990ed4acb21c" />
+
 1. Klik tombol **"New Category"** di pojok kanan atas
 2. Isi form dengan data berikut:
 
    **Field yang wajib diisi:**
-   - **Name** - Nama kategori (contoh: "Pakaian Pria")
-   - **Icon** - Icon untuk kategori (format: text/icon class)
-
-   **Field opsional:**
-   - Slug akan otomatis dihasilkan dari Name
+   - **Name** - Nama kategori (contoh: "Sepatu Sekolah")
+   - **Icon** - Icon untuk kategori (format: file gambar)
 
 3. Klik tombol **"Create"** untuk menyimpan
 
-**[GAMBAR SLOT 15: Screenshot Form Tambah Kategori]**
+<img width="1366" height="768" alt="Screenshot (324)" src="https://github.com/user-attachments/assets/6c5786f1-ab17-47ca-b4bd-35f0eadeab38" />
 
 ### 6.4 Mengedit Kategori
 
@@ -357,7 +337,7 @@ Kategori digunakan untuk mengorganisir produk berdasarkan jenisnya. Setiap produ
 2. Ubah data yang diperlukan
 3. Klik **"Save"** untuk menyimpan perubahan
 
-**[GAMBAR SLOT 16: Screenshot Form Edit Kategori]**
+<img width="1366" height="768" alt="Screenshot (325)" src="https://github.com/user-attachments/assets/27e67c26-7f60-4224-bbc6-d635a15ec534" />
 
 ### 6.5 Menghapus Kategori
 
@@ -367,7 +347,7 @@ Kategori digunakan untuk mengorganisir produk berdasarkan jenisnya. Setiap produ
 
 **⚠️ Peringatan:** Pastikan tidak ada produk yang masih menggunakan kategori tersebut sebelum menghapus.
 
-**[GAMBAR SLOT 17: Screenshot Dialog Konfirmasi Hapus]**
+<img width="1366" height="768" alt="Screenshot (326)" src="https://github.com/user-attachments/assets/8b4c04db-709c-4ebe-9dfc-42405c82e578" />
 
 ### 6.6 Memulihkan Kategori Terhapus
 
