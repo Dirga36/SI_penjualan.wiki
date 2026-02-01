@@ -1,0 +1,1 @@
+> ## Note: Buku Manual ini sudah _deprecated_, gunakan Buku Manual yang [baru](https://docs.google.com/document/d/149suiSxI8HzuPS5Kb3dvF-i-ILpRyXNYrAWfAXfKu6M/edit?usp=sharing).
